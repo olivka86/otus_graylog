@@ -1,0 +1,4 @@
+server_url: "http://10.0.0.142:9000/api/"
+server_api_token: "uoehmbbhd6qg9vuac9sr0l2t611bh3m5ob8ee8bv28tutkhguo5"
+node_name: lamp-server
+update_interval: 10
